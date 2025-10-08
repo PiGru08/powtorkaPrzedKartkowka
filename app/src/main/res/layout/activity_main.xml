@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Podaj liczbe"
+        android:textSize="30dp"/>
+
+    <EditText
+        android:id="@+id/editTextLiczba"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="textPersonName"
+        />
+
+    <EditText
+        android:id="@+id/editTextLiczba2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="textPersonName"
+         />
+
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/radioButtonSumaCyfr"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SUMA CYFR" />
+
+        <RadioButton
+            android:id="@+id/radioButtonSilnia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SILNIA" />
+
+        <RadioButton
+            android:id="@+id/radioButtonIleDzielnikow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ILE DZIELNIKOW" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/buttonOblicz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Oblicz" />
+
+    <TextView
+        android:id="@+id/textViewWynik"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+         />
+
+    <Spinner
+        android:id="@+id/spinner"
+        android:entries="@array/spinner_kalkulator"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+
+    <Button
+        android:id="@+id/buttonObliczSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Oblicz" />
+
+</LinearLayout>
